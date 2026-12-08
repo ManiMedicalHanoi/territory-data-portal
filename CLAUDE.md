@@ -1,0 +1,6 @@
+# territory-data-portal — Bản đồ bệnh viện (MMH Hospital Intel)
+
+Kho CÔNG KHAI, GitHub Pages từ `main`. Người dùng là nhân sự MANI Medical Hanoi — trả lời bằng tiếng Việt.
+- Mã gốc: `mmh-backend ▸ apps/hosp-portal/` (riêng tư). Sửa ở đó, chép sang đây. Tài liệu: `mmh-backend ▸ docs/hosp-intel/README.md`.
+- KHÔNG đưa dữ liệu bệnh viện, danh bạ bác sĩ, bài viết, khoá vào kho này. Dữ liệu chỉ tải qua Training Hub `hsData` khi đã đăng nhập.
+- Đổi file ⇒ tăng `?v=` trong index.html và `V` trong sw.js.
