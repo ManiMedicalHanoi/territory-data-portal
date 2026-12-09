@@ -5,3 +5,4 @@ Kho CÔNG KHAI, GitHub Pages từ `main`. Người dùng là nhân sự MANI Med
 - KHÔNG đưa dữ liệu bệnh viện, danh bạ bác sĩ, bài viết, khoá vào kho này. Dữ liệu chỉ tải qua Training Hub `hsData` khi đã đăng nhập.
 - Đổi file ⇒ tăng `?v=` trong index.html và `V` trong sw.js.
 - Thư mục `radar/` = app **MMH Market Radar** (mã gốc `mmh-backend ▸ apps/market-radar/`). Dữ liệu chỉ tải qua Training Hub `hsData kind=mr` khi đã đăng nhập; ở đây chỉ có index.html + ảnh sản phẩm.
+- Thêm thư mục / file mới ⇒ thêm vào lệnh `cp -r` trong `.github/workflows/pages.yml` (workflow chỉ xuất bản danh sách cố định — 10/12/2026 radar/ từng bị 404 vì thiếu).
